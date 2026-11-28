@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest something Raijin should do.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Raijin aims to stay lightweight, fast, private, efficient and secure. Ideas that fit those goals are the most likely to be picked up.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: The problem it solves, or how you would use it.
+    validations:
+      required: true
+  - type: textarea
+    id: other
+    attributes:
+      label: How other browsers do it (optional)
+      description: For example Edge, Chrome, Brave or Firefox.
