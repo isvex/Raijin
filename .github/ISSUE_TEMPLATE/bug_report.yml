@@ -1,0 +1,59 @@
+name: Bug report
+description: Something in Raijin is broken or behaves wrongly.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please do not include passwords, personal browsing data or private file paths.
+  - type: input
+    id: version
+    attributes:
+      label: Raijin version
+      description: Shown in Windows Settings > Apps > Installed apps (for example 0.9.6.6).
+      placeholder: 0.9.6.6
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Website (if the problem is on a site)
+      placeholder: https://example.com
+  - type: dropdown
+    id: window
+    attributes:
+      label: Window type
+      options:
+        - Normal window
+        - InPrivate window
+        - Both
+        - Not sure
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag images here if they help. Hide anything personal first.
