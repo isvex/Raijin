@@ -1,0 +1,19 @@
+[package]
+name = "raijin-adblock"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+[lib]
+crate-type = ["cdylib", "rlib"]
+[dependencies]
+adblock = { path = "../upstream/adblock", version = "=0.14.0", default-features = false, features = ["embedded-domain-resolver", "full-regex-handling", "css-validation"] }
+serde_json = "=1.0.157"
+regex = { version = "=1.13.1", default-features = false, features = ["std", "perf", "unicode-case", "unicode-perl"] }
+url = "=2.5.9"
+[dev-dependencies]
+# Tests only: the official PSL cases need "no registrable domain" (null), which the engine's resolver folds into the whole host.
+addr = { version = "=0.15.6", default-features = false, features = ["psl"] }
+[profile.release]
+lto = true
+codegen-units = 1
+strip = "symbols"

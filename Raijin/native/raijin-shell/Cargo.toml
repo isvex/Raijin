@@ -1,0 +1,26 @@
+[package]
+name = "raijin-shell"
+version = "0.10.251"
+edition = "2024"
+description = "Raijin native browser shell (stage 1 of docs/NATIVE-SHELL-SCOPE.md): Win32 window, tabs, address bar, WebView2 and the native ad-block engine"
+license = "GPL-3.0-or-later"
+publish = false
+
+# No third-party crates: Win32, COM and WebView2 are called directly, so the build is offline and the binary small.
+[dependencies]
+
+# Deliberate fault injection (test seams that make the shell fail on purpose) and the test-only update-key override are compiled in
+# only with this feature, never by default.
+[features]
+fault-injection = []
+
+[[bin]]
+name = "RaijinNative"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

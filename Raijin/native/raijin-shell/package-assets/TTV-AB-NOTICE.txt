@@ -1,0 +1,15 @@
+TTV AB — third-party extension bundled unchanged
+Author: GosuDRM. Raijin is independent and is not affiliated with this author.
+Original repository: https://github.com/GosuDRM/TTV-AB
+License: MIT-based with repository attribution; see TTV-AB-LICENSE.txt and
+LICENSE inside the original archive. Credit and repository URL are required.
+Release: 26.0.0 (published October 29, 2026)
+Archive: https://github.com/GosuDRM/TTV-AB/releases/download/v26.0.0/ttv-ab-26.0.0-chrome.zip
+SHA-256: 976d26d2646f1b7baff4b8acf76ce5b940fabd9790c712c371434357266d2b60
+
+The archive includes manifest, content scripts, service worker, UI, translations,
+privacy policy and license. Raijin verifies the bundled archive before
+extraction and provides the publisher's original popup page as an extension tab.
+Automatic updates use this publisher's official GitHub release assets. Twitch
+ad-blocking efficacy and runtime compatibility depend on upstream/site changes
+and need testing on Windows; no success guarantee is made.

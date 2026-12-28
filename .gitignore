@@ -1,0 +1,8 @@
+.artifacts/
+**/target/
+**/target-fault/
+**/bin/
+**/obj/
+**/*.key
+**/*.pem
+**/*.pfx

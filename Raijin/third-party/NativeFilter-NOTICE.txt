@@ -1,0 +1,21 @@
+Peter Lowe (pgl@yoyo.org), https://pgl.yoyo.org/adservers/
+Data extracted from uBlock Origin Lite 2026.1012.1545, pgl.json, bundled publisher snapshot distributed under GPL v3.
+Changes: domain-only extraction, union with Raijin 29-domain fallback, removal of redundant subdomains, ordinal sorting.
+NativeFilter-pgl-source.json is the exact input; NativeFilter-LICENSE.txt contains the license. Original publisher archive and corresponding source archives remain bundled.
+Upstream permits combining/re-publishing lists: https://pgl.yoyo.org/adservers/ (submit-hostname section).
+No automatic or unverified updates.
+
+Redirect stand-in resources (compiled into raijin_adblock.dll)
+uBlock Origin redirect resources (blank script, 1x1 image, silent audio/video, ad-player stubs and similar; about 62 KB), taken from the web_accessible_resources of
+uBlock Origin Lite 2026.1110.1816. Copyright (C) Raymond Hill and uBlock Origin contributors, GPL v3 or later (https://github.com/gorhill/uBlock). They are
+sent back locally only as the answer to a request a filter rule marked $redirect=<name>. File list and SHA-256 hashes: Raijin/native/raijin-adblock/resources/NOTICE.txt.
+
+Scriptlet library (Raijin/src/Raijin/Assets/scriptlet-library.txt)
+uBlock Origin's scriptlet functions (the js/resources modules shipped in uBlock Origin Lite 2026.1110.1816), extracted by tools/development/Build-ScriptletLibrary.ps1 and unmodified apart from
+the plain-text container. Copyright (C) Raymond Hill and uBlock Origin contributors, GPL v3 or later (https://github.com/gorhill/uBlock). A filter list supplies only data arguments for these functions
+(ADR 0070); the functions named by a host's rules, and nothing else, are sent to a page of that host.
+
+Procedural cosmetic engine (Raijin/src/Raijin/Assets/procedural-engine.js)
+uBlock Origin Lite's js/scripting/css-procedural-api.js (2026.1110.1816), changed only mechanically (a function expression returning the class, a stub for the extension API, no global registration; the
+asset's header lists the changes). Copyright (C) Raymond Hill and uBlock Origin contributors, GPL v3 or later (https://github.com/gorhill/uBlock). It runs only on pages whose host has procedural rules
+that the native runner does not handle, with task objects compiled from list text by documents.rs (a bounded grammar; nothing from a list is run as code).

@@ -1,0 +1,15 @@
+﻿Raijin's on-device page translation uses Mozilla's Bergamot translation engine.
+
+bergamot-translator.js
+  JavaScript loader for the Bergamot WebAssembly engine, unmodified, as vendored in Firefox
+  (toolkit/components/translations/bergamot-translator, release v0.6.0, revision eea6e5a80aa4ddd86d9cc35ce9a65b79aa3ab96d,
+  https://github.com/mozilla/translations). Licensed under the Mozilla Public License 2.0 (MPL-2.0.txt in this folder).
+  Source: https://github.com/mozilla/translations and https://github.com/mozilla-firefox/firefox
+
+raijin-translate.js
+  Raijin's engine page script. Its model setup follows Firefox's translations-engine.worker.js (MPL-2.0).
+
+The engine binary (bergamot-translator.wasm) and the language models are not shipped with Raijin. They are downloaded on
+first use from Mozilla's Remote Settings service (firefox.settings.services.mozilla.com and
+firefox-settings-attachments.cdn.mozilla.net), verified against the size and SHA-256 that Mozilla publishes, and used under
+the terms Mozilla publishes them with. Pages are translated on this PC; page text is never sent to Mozilla or anyone else.

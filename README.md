@@ -40,7 +40,7 @@ A fast, private browser for Windows. Ad and tracker blocking is built in, it run
 
 🧩 **Extensions and themes**
 - Add extensions from the Chrome Web Store and Edge Add-ons, with automatic updates.
-- Add browser themes from the Chrome, Edge and Firefox stores, or pick one of eight built-in themes: Charge, Light, Pink, Rose gold, Frosted glass, Aurora, Dusk and Ember.
+- Add browser themes from the Chrome, Edge and Firefox stores, or pick one of ten built-in themes: Charge, Thunder, Raijū, Arashi, Inazuma, Oni, Cloud, Fūjin, Washi and Sakura.
 
 📥 **Downloads**
 - Pause, resume and cancel downloads.
@@ -60,4 +60,10 @@ A fast, private browser for Windows. Ad and tracker blocking is built in, it run
 
 - The installer has no Authenticode publisher certificate, so Windows may show a warning. Raijin's updates are signed and checked separately.
 - Extensions work when they use features Raijin supports. Extensions you load from a folder are updated manually.
-- Raijin's ad blocking uses a modified version of adblock-rust (MPL-2.0). Its source code is attached to every release as `adblock-rust-0.13.3-raijin-modifications.zip`, together with the release checksums.
+- Raijin's ad blocking uses a modified version of Brave's adblock-rust and parts of uBlock Origin. See [THIRD-PARTY.md](THIRD-PARTY.md).
+
+## 🔓 Source code
+
+Raijin is open source under the [GNU General Public License, version 3 or later](LICENSE). The Raijin name and logo have their own rules for changed versions, in [NAME-AND-LOGO.md](NAME-AND-LOGO.md).
+
+To build it yourself, see [BUILDING.md](BUILDING.md). The code is written in Rust: the browser is in `Raijin/native/raijin-shell`, the ad-block engine in `Raijin/native/raijin-adblock`.

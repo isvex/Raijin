@@ -1,0 +1,4 @@
+# Reproducible release builds: no link timestamp in the PE header (two clean builds in different target directories are
+# then byte-identical; verified 2026-11-09). Same flag the pinned ad-block DLL build already uses.
+[target.x86_64-pc-windows-gnu]
+rustflags = ["-Clink-arg=-Wl,--no-insert-timestamp"]

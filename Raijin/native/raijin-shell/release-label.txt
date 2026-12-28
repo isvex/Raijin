@@ -1,0 +1,4 @@
+# Public label of a release build, e.g. 0.9.3 (shown to people and in the exe's ProductVersion).
+# Leave empty for development builds; they show their own number. The delivery version is Cargo.toml's version + ".0"
+# (published releases use 0.10.N.0; see docs/RELEASE_SAFEGUARDS.md, owner decisions 2026-11-03).
+0.9.9.43

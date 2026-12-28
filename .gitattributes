@@ -1,0 +1,4 @@
+# Several files are checked by hash: never convert line endings.
+* -text
+Raijin/native/upstream/** linguist-vendored
+Raijin/native/filter-sources/** linguist-vendored

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "purpose": "Files every native package ships under Assets/ beside RaijinNative.exe (bundled Twitch extension, translation engine scripts and their notices). Restored 2026-11-26 from fb76f7f^ after the WPF-source removal dropped them from packaging; RaijinNative.exe pins TTV-AB.zip (extensions.rs TTV_HASH).",
+  "source": "git fb76f7f^:AsterBrowser/src/AsterBrowser/Assets (TTV-AB-NOTICE.txt: product name updated to Raijin)",
+  "files": [
+    {
+      "path": "TTV-AB-LICENSE.txt",
+      "sha256": "8b6d091a09584acce0daeaba15e452962ef357337bafa91f59af185221dcf260"
+    },
+    {
+      "path": "TTV-AB-NOTICE.txt",
+      "sha256": "6d2f688465cae0aff56db6a3639108fa94c4d03305090a454bfe87dbe304dbf5"
+    },
+    {
+      "path": "TTV-AB.zip",
+      "sha256": "976d26d2646f1b7baff4b8acf76ce5b940fabd9790c712c371434357266d2b60"
+    },
+    {
+      "path": "Translation/MPL-2.0.txt",
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    {
+      "path": "Translation/NOTICE.txt",
+      "sha256": "30e9d93062f4c26001dc813ed96de81eab881503ab1b63230244793c602e85ae"
+    },
+    {
+      "path": "Translation/bergamot-translator.js",
+      "sha256": "faff1ef6285b0d26f01787776fd49299dfb756ecb9688aa990c250e66797b47d"
+    },
+    {
+      "path": "Translation/raijin-translate.js",
+      "sha256": "d5295b3b16a872759386431fc8ee4903f14744b8a29aaf10aafe028e05868502"
+    }
+  ]
+}
