@@ -46,7 +46,7 @@ The ad and tracker blocker is part of the browser. It is on from the first page,
 - **Smooth to use.** Menus, tabs and scrolling move at your screen's full refresh rate.
 - **See where memory goes.** The task manager (**Shift+Esc**) shows what each tab uses.
 
-## 🗂️ Tabs and Kumos
+## 📂 Tabs and Kumos
 
 <p align="center">
   <img src="images/sidebar.png" alt="Tabs in a sidebar, grouped into two Kumos, in the Oni theme" width="100%">
